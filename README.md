@@ -14,6 +14,7 @@ I love building robust software solutions, exploring new technologies, and colla
 [Linkedin](https://www.linkedin.com/in/abhiudaydas/)
 
 ### 💼 Experience
+- Management Trainee at **IKF Home Finance Limited** (Hyderabad, Telangana). Handling Data Analysis Work, IT Administrator Work and Loan Origination Software Application Support work in Risk Department. Duration: [May 2026 – Present]
 - Finance Intern at **NMDC Limited** (Hyderabad, Telangana). Financial Analysis of a Navratna Public Sector Enterprise. Duration: [May 2025 – June 2025]
 - Software Engineering Intern at **HighRadius**. Developed and designed an AI-enabled B2B Invoice Management Web Application. Duration: [Jan 2022 - April 2022]
 
